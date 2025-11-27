@@ -1,0 +1,29 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_Login_DataDriven,Chrome 142.0.7444.176,,,27-11-2025 20:08:10,27-11-2025 20:08:19,9.822s,PASSED
+,,,,,,,
+Test Cases/TC_Login_SauceDemo,Chrome 142.0.7444.176,,,27-11-2025 20:08:10,27-11-2025 20:08:19,9.269s,PASSED
+"DATA BINDING - {""(Default) usern..."":"""",""(Default) passw..."":""""}",,,,,,,
+username = ((username != null)) ? username : standard_user,Chrome 142.0.7444.176,,,27-11-2025 20:08:11,27-11-2025 20:08:11,0.006s,PASSED
+password = ((password != null)) ? password : secret_sauce,Chrome 142.0.7444.176,,,27-11-2025 20:08:11,27-11-2025 20:08:11,0.003s,PASSED
+"println(""=== TEST START ==="")",Chrome 142.0.7444.176,,,27-11-2025 20:08:11,27-11-2025 20:08:11,0.005s,PASSED
+"println(""Username: "" + username)",Chrome 142.0.7444.176,,,27-11-2025 20:08:11,27-11-2025 20:08:11,0.005s,PASSED
+"println(""Password: "" + password)",Chrome 142.0.7444.176,,,27-11-2025 20:08:11,27-11-2025 20:08:11,0.004s,PASSED
+"openBrowser("""")",Chrome 142.0.7444.176,Buka website SauceDemo,,27-11-2025 20:08:11,27-11-2025 20:08:12,1.870s,PASSED
+"navigateToUrl(""https://www.saucedemo.com/"")",Chrome 142.0.7444.176,,,27-11-2025 20:08:12,27-11-2025 20:08:13,0.460s,PASSED
+"println(""URL sebelum login: "" + getUrl())",Chrome 142.0.7444.176,Debug: Cek halaman login,,27-11-2025 20:08:13,27-11-2025 20:08:13,0.030s,PASSED
+"println(""Title: "" + getWindowTitle())",Chrome 142.0.7444.176,,,27-11-2025 20:08:13,27-11-2025 20:08:13,0.025s,PASSED
+"setText(findTestObject(""Object Repository/Page_Swag Labs/input_Swag Labs_user-name""), username)",Chrome 142.0.7444.176,Input username,,27-11-2025 20:08:13,27-11-2025 20:08:15,2.037s,PASSED
+"println(""✓ Username diinput"")",Chrome 142.0.7444.176,,,27-11-2025 20:08:15,27-11-2025 20:08:15,0.002s,PASSED
+"setText(findTestObject(""Object Repository/Page_Swag Labs/input_Swag Labs_password""), password)",Chrome 142.0.7444.176,Input password,,27-11-2025 20:08:15,27-11-2025 20:08:16,0.589s,PASSED
+"println(""✓ Password diinput"")",Chrome 142.0.7444.176,,,27-11-2025 20:08:16,27-11-2025 20:08:16,0.002s,PASSED
+"click(findTestObject(""Object Repository/Page_Swag Labs/input_Swag Labs_login-button""))",Chrome 142.0.7444.176,Klik tombol login,,27-11-2025 20:08:16,27-11-2025 20:08:16,0.354s,PASSED
+"println(""✓ Tombol login diklik"")",Chrome 142.0.7444.176,,,27-11-2025 20:08:16,27-11-2025 20:08:16,0.003s,PASSED
+delay(3),Chrome 142.0.7444.176,Tunggu dan cek hasil,,27-11-2025 20:08:16,27-11-2025 20:08:19,3.029s,PASSED
+currentUrl = getUrl(),Chrome 142.0.7444.176,Debug: Cek status setelah login,,27-11-2025 20:08:19,27-11-2025 20:08:19,0.011s,PASSED
+pageTitle = getWindowTitle(),Chrome 142.0.7444.176,,,27-11-2025 20:08:19,27-11-2025 20:08:19,0.010s,PASSED
+"println(""URL setelah login: "" + currentUrl)",Chrome 142.0.7444.176,,,27-11-2025 20:08:19,27-11-2025 20:08:19,0.002s,PASSED
+"println(""Title setelah login: "" + pageTitle)",Chrome 142.0.7444.176,,,27-11-2025 20:08:19,27-11-2025 20:08:19,0.001s,PASSED
+"if (currentUrl.contains(""inventory.html""))",Chrome 142.0.7444.176,Cek apakah login berhasil atau gagal,,27-11-2025 20:08:19,27-11-2025 20:08:19,0.267s,PASSED
+"else if (verifyElementPresent(findTestObject(""Object Repository/Page_Swag Labs/h3_Epic sadface Sorry, this user has been locked out""), 5, OPTIONAL))",Chrome 142.0.7444.176,,,27-11-2025 20:08:19,27-11-2025 20:08:19,0.002s,PASSED
+closeBrowser(),Chrome 142.0.7444.176,Tutup browser,,27-11-2025 20:08:19,27-11-2025 20:08:19,0.146s,PASSED
+"println(""=== TEST END ==="")",Chrome 142.0.7444.176,,,27-11-2025 20:08:19,27-11-2025 20:08:19,0.001s,PASSED
